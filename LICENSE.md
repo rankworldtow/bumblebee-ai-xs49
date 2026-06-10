@@ -1,4 +1,4 @@
-# 
+# Élite Bumblebee herramientas. Con generación de código y ingeniería de prompts — optimizado para el máximo rendimiento y eficiencia.
 
 
 
